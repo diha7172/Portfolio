@@ -2,24 +2,36 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; object-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Program Council Portal - Dinuka Hannadige</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=8">
+  <meta name="description" content="Grew a crew scheduler into Program Council&#x27;s full operations portal: auto-scheduling, a public quoting &amp; booking system with AI-assisted revisions, a queued email/calendar pipeline, and a geofenced QR time clock. 30 users, 34 tables, 597 emails sent.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=10">
 </head>
 <body>
-<nav>
-  <a href="../index.html" class="nav-logo" style="text-decoration:none">Dinuka Hannadige</a>
-  <ul class="nav-links"><li><a href="../projects.html" style="color:var(--text)">Projects</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#about">About</a></li><li><a href="../index.html#resume">Resume</a></li><li><a href="../index.html#contact">Contact</a></li></ul>
-</nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a href="../index.html" class="brand">Dinuka Hannadige</a>
+    <ul class="site-nav">
+      <li><a href="../projects.html" aria-current="page">Work</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../Hannadige_Dinuka_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
 
-<div class="project-detail-wrap">
+<main id="main" class="project-detail-wrap">
+  <div class="crumb"><a href="../projects.html">Work</a> / Software</div>
   <div class="project-block">
     <div class="project-header">
-      <div class="project-num">S.02</div>
-      <h1 class="project-title">Program Council<br>Portal</h1>
+      <h1 class="project-title">Program Council Portal</h1>
       <div class="project-meta">
         <div class="project-year">2026 - Present</div>
         <div class="project-team">CU Boulder Program Council</div>
@@ -28,40 +40,40 @@
     <div class="project-body">
       <div class="project-images">
         <figure class="shot-fig">
-          <div class="browser-frame"><div class="bf-bar"><span></span><span></span><span></span><em>cu-pc-portal.vercel.app</em></div><img class="shot" width="1280" height="800" src="../assets/crew/portal-hub.png" alt="PC Portal hub: Production request or Crew Scheduler" loading="lazy"></div>
+          <div class="browser-frame"><div class="bf-bar"><em>cu-pc-portal.vercel.app</em></div><img class="shot" width="1280" height="800" src="../assets/crew/portal-hub.png" alt="PC Portal hub: Production request or Crew Scheduler" loading="lazy"></div>
           <figcaption class="img-caption"><strong>Portal Hub: One Front Door</strong><span>What started as a scheduler is now the organization's portal: student orgs and departments get an instant production quote and can track a booking with no account, while crew, staff, managers, and advisors sign in to schedule.</span></figcaption>
         </figure>
         <figure class="shot-fig">
-          <div class="browser-frame"><div class="bf-bar"><span></span><span></span><span></span><em>cu-pc-portal.vercel.app/calendar</em></div><img class="shot" width="2200" height="1800" src="../assets/crew/calendar.png" alt="Schedule Calendar" loading="lazy"></div>
+          <div class="browser-frame"><div class="bf-bar"><em>cu-pc-portal.vercel.app/calendar</em></div><img class="shot" width="2200" height="1800" src="../assets/crew/calendar.png" alt="Schedule Calendar" loading="lazy"></div>
           <figcaption class="img-caption"><strong>Schedule Calendar</strong><span>The week view: every crew member’s assigned shifts across events, color-coded and filterable by role, on a dark scheduling calendar.</span></figcaption>
         </figure>
         <div class="gallery-2 gallery-cap">
           <figure class="shot-fig">
-          <div class="browser-frame"><div class="bf-bar"><span></span><span></span><span></span><em>cu-pc-portal.vercel.app/assign</em></div><img class="shot" width="2000" height="2594" src="../assets/crew/assign.png" alt="Assign &amp; Auto-Assign" loading="lazy"></div>
+          <div class="browser-frame"><div class="bf-bar"><em>cu-pc-portal.vercel.app/assign</em></div><img class="shot" width="2000" height="2594" src="../assets/crew/assign.png" alt="Assign &amp; Auto-Assign" loading="lazy"></div>
           <figcaption class="img-caption"><strong>Assign &amp; Auto-Assign</strong><span>Managers assign crew to each event, or hit “Auto-assign all open spots” to fill shifts from available crew with the fewest hours. Open shifts can be released for pickup.</span></figcaption>
         </figure>
           <figure class="shot-fig">
-          <div class="browser-frame"><div class="bf-bar"><span></span><span></span><span></span><em>cu-pc-portal.vercel.app/availability</em></div><img class="shot" width="2000" height="3550" src="../assets/crew/availability.png" alt="Crew Availability" loading="lazy"></div>
+          <div class="browser-frame"><div class="bf-bar"><em>cu-pc-portal.vercel.app/availability</em></div><img class="shot" width="2000" height="3550" src="../assets/crew/availability.png" alt="Crew Availability" loading="lazy"></div>
           <figcaption class="img-caption"><strong>Crew Availability</strong><span>Crew set recurring weekly hours with per-day time blocks and specific-date overrides, so the engine only assigns people who are actually free.</span></figcaption>
         </figure>
         </div>
         <div class="gallery-2 gallery-cap">
           <figure class="shot-fig">
-          <div class="browser-frame"><div class="bf-bar"><span></span><span></span><span></span><em>cu-pc-portal.vercel.app/requests</em></div><img class="shot" width="2000" height="1640" src="../assets/crew/approvals.png" alt="Swap &amp; Time-Off Approvals" loading="lazy"></div>
+          <div class="browser-frame"><div class="bf-bar"><em>cu-pc-portal.vercel.app/requests</em></div><img class="shot" width="2000" height="1640" src="../assets/crew/approvals.png" alt="Swap &amp; Time-Off Approvals" loading="lazy"></div>
           <figcaption class="img-caption"><strong>Swap &amp; Time-Off Approvals</strong><span>The manager queue: shift-swap requests awaiting approval (Sam Chen covering Alex Rivera) and time-off requests, each approved or denied with a full audit trail.</span></figcaption>
         </figure>
           <figure class="shot-fig">
-          <div class="browser-frame"><div class="bf-bar"><span></span><span></span><span></span><em>cu-pc-portal.vercel.app/open-shifts</em></div><img class="shot" width="2000" height="2000" src="../assets/crew/open-shifts.png" alt="Open-Shift Pickup" loading="lazy"></div>
+          <div class="browser-frame"><div class="bf-bar"><em>cu-pc-portal.vercel.app/open-shifts</em></div><img class="shot" width="2000" height="2000" src="../assets/crew/open-shifts.png" alt="Open-Shift Pickup" loading="lazy"></div>
           <figcaption class="img-caption"><strong>Open-Shift Pickup</strong><span>The staff side: open shifts released by managers appear here for crew to claim first-come, keeping events covered when plans change.</span></figcaption>
         </figure>
         </div>
         <div class="gallery-2 gallery-cap">
           <figure class="shot-fig">
-          <div class="browser-frame"><div class="bf-bar"><span></span><span></span><span></span><em>cu-pc-portal.vercel.app/notifications</em></div><img class="shot" width="1360" height="5354" src="../assets/crew/notifications.png" alt="Email Notifications" loading="lazy"></div>
+          <div class="browser-frame"><div class="bf-bar"><em>cu-pc-portal.vercel.app/notifications</em></div><img class="shot" width="1360" height="5354" src="../assets/crew/notifications.png" alt="Email Notifications" loading="lazy"></div>
           <figcaption class="img-caption"><strong>Email Notifications</strong><span>Four serverless email templates (open-shift alerts, shift reminders, a weekly digest, and calendar invites for assigned shifts) sent from Supabase Edge Functions.</span></figcaption>
         </figure>
           <figure class="shot-fig">
-          <div class="browser-frame"><div class="bf-bar"><span></span><span></span><span></span><em>cu-pc-portal.vercel.app/availability</em></div><img class="shot" width="840" height="1760" src="../assets/crew/mobile.png" alt="Mobile Availability" loading="lazy"></div>
+          <div class="browser-frame"><div class="bf-bar"><em>cu-pc-portal.vercel.app/availability</em></div><img class="shot" width="840" height="1760" src="../assets/crew/mobile.png" alt="Mobile Availability" loading="lazy"></div>
           <figcaption class="img-caption"><strong>Mobile Availability</strong><span>The full scheduler is responsive: crew set availability, pick up shifts, and view their schedule from a phone.</span></figcaption>
         </figure>
         </div>
@@ -73,83 +85,41 @@
         <div class="metric-row"><div><div class="stat-num">34</div><div class="stat-label">Tables</div></div><div><div class="stat-num">30</div><div class="stat-label">Active users</div></div><div><div class="stat-num">6</div><div class="stat-label">Roles</div></div><div><div class="stat-num">597</div><div class="stat-label">Emails sent</div></div></div>
         <p class="project-desc">As Director of Operations for CU Boulder&rsquo;s Program Council, I built, and keep building, the portal the organization runs on. What began as a crew scheduler is now one front door for everyone: student orgs, departments, and external clients get an instant production quote and can track a booking without an account, while crew, staff, managers, and advisors sign in to schedule. Behind it, a weekly auto-scheduler fills shifts from real availability, a queued email and calendar pipeline keeps everyone informed, and a geofenced QR time clock is rolling out.</p>
         <ul class="project-bullets">
-          <li>Built a weekly <strong>auto-scheduler</strong>: cron-driven runs with retry (running &rarr; succeeded / retrying / failed), decline memory so someone who stepped off an event is never placed back on it, weekly commitments with an office-hours fallback, and automated Saturday availability asks, with every shift tagged by how it came about (auto / pickup / override / supervisor).</li>
+          <li>Built a weekly <strong>auto-scheduler</strong>: cron-driven runs with retry (running  succeeded / retrying / failed), decline memory so someone who stepped off an event is never placed back on it, weekly commitments with an office-hours fallback, and automated Saturday availability asks, with every shift tagged by how it came about (auto / pickup / override / supervisor).</li>
           <li>Built a <strong>production quoting &amp; booking system</strong>: a 27-item priced catalog and 9 bundles, instant quotes with line items, discount and tax math, booking reference codes, a five-state review flow, change requests, and a price-change audit log, open to RSOs, departments, and external clients with no account required.</li>
-          <li>Added <strong>AI-assisted request revisions</strong>: a <code>suggest-request-fix</code> Edge Function proposes fixes to a booking, and every revision is tracked with its source (manual / AI / auto), the model used, and a proposed &rarr; applied / denied / superseded lifecycle so a manager always has the final say.</li>
+          <li>Added <strong>AI-assisted request revisions</strong>: a <code>suggest-request-fix</code> Edge Function proposes fixes to a booking, and every revision is tracked with its source (manual / AI / auto), the model used, and a proposed  applied / denied / superseded lifecycle so a manager always has the final say.</li>
           <li>Engineered a <strong>reliable email + calendar pipeline</strong>: a queued outbox (attempts, last error, attachments) drained by a <code>send-outbox</code> function; per-shift and per-event notices, weekly digests, and asks guarded by primary-key claims so a retry or a racing cron can never double-send; and iCal <code>SEQUENCE</code> tracking per person per event so a calendar never drops a newer invite as stale. <strong>597 emails</strong> delivered to date.</li>
           <li>Rolled out a <strong>geofenced QR time clock</strong>: QR clock-in with GPS distance and accuracy checks, auto-close and capping, office vs. shift blocks, a rotating-code kiosk role, emailed period summaries, and unscheduled entries routed to manager review.</li>
           <li>Extended the RLS model to <strong>six roles</strong> (crew / staff / manager / client / advisor / kiosk) with on-leave and department attributes, shift archiving with hours worked, drop-vs-swap coverage requests, supervisor and split shifts, and international work-hour compliance flags.</li>
           <li>Scaled from <strong>10 to 30 active users</strong> and from 9 to 34 tables while staying in production the whole time; the original notification functions have been iterated 14-22 revisions each as the workflow grew.</li>
         </ul>
-        <div class="project-role" style="margin-top:48px">Under the Hood</div>
+        <div class="project-role" style="margin-top:40px">Under the Hood</div>
         <ul class="project-bullets">
           <li>The trust model is anon-key-plus-RLS: the frontend ships only Supabase's public key, and every authorization decision lives in Postgres. A <code>SECURITY DEFINER</code> trigger on <code>auth.users</code> assigns roles at signup server-side: crew and staff freely, manager only if the submitted code matches one stored in a config table with RLS enabled and deliberately zero policies, so no client can ever read it.</li>
           <li>Open-shift pickup is race-safe at the database layer: a <code>BEFORE INSERT</code> trigger takes a <code>SELECT &hellip; FOR UPDATE</code> row lock on the event, so two people tapping the last spot at the same instant can't both win: one gets the shift, the other gets "this shift just filled up." A <code>unique(event_id, user_id)</code> constraint separately blocks double-claiming.</li>
-          <li>The swap state machine runs entirely through server-side RPCs: <code>claim_swap()</code> moves open &rarr; pending under a row lock while rejecting self-covers and people already on the event, and <code>review_swap()</code> atomically reassigns the underlying shift row on approval, so a shift can never change hands without a manager's decision, no matter what the client sends.</li>
+          <li>The swap state machine runs entirely through server-side RPCs: <code>claim_swap()</code> moves open  pending under a row lock while rejecting self-covers and people already on the event, and <code>review_swap()</code> atomically reassigns the underlying shift row on approval, so a shift can never change hands without a manager's decision, no matter what the client sends.</li>
           <li>Availability resolves through a strict precedence chain (approved time off, then single-date overrides, then weekly rules filtered by weekday and term date range), classifying each person as covered, partial, or unavailable for an event's exact time window. Auto-assign fills only fully-covered crew, sorted fewest-shifts-first for fairness, and is position-aware when an event defines a per-role breakdown (e.g. 2 Leads + 3 General).</li>
-          <li>Notifications are Database Webhooks &rarr; Deno Edge Functions: an insert on <code>shifts</code> triggers a hand-built iCalendar <code>METHOD:REQUEST</code> invite emailed to the assignee with all managers CC'd, and flipping an event to open-for-pickup broadcasts to every eligible person (BCC'd for privacy). A third function, guarded by a shared cron secret, sends day-before reminders and weekly digests on a pg_cron schedule. All three exit cleanly until SMTP secrets are set, so email is purely additive.</li>
+          <li>Notifications are Database Webhooks  Deno Edge Functions: an insert on <code>shifts</code> triggers a hand-built iCalendar <code>METHOD:REQUEST</code> invite emailed to the assignee with all managers CC'd, and flipping an event to open-for-pickup broadcasts to every eligible person (BCC'd for privacy). A third function, guarded by a shared cron secret, sends day-before reminders and weekly digests on a pg_cron schedule. All three exit cleanly until SMTP secrets are set, so email is purely additive.</li>
         </ul>
         <div class="resume-actions" style="margin-top:36px">
-          <a href="https://cu-pc-portal.vercel.app" class="btn btn-primary" target="_blank" rel="noopener">Launch Live App &rarr;</a>
+          <a href="https://cu-pc-portal.vercel.app" class="btn btn-primary" target="_blank" rel="noopener">Launch Live App </a>
         </div>
       </div>
     </div>
   </div>
-</div>
+</main>
 
-<section class="other-projects">
-  <div class="other-projects-heading">Other Projects</div>
-  <div class="other-projects-grid">
-    <a href="../projects/aloft.html" class="proj-card">
-  <div class="proj-card-thumb"><img src="../assets/aloft/dashboard.webp" alt="Aloft personal flight log" loading="lazy"></div>
-  <div class="proj-card-body">
-    <div class="proj-card-num">S.01 / Software</div>
-    <div class="proj-card-title">Aloft: Personal Flight Log</div>
-    <div class="proj-card-tags"><span class="tag">Personal Project</span><span class="tag" style="color:var(--accent2)">Full-Stack Developer</span></div>
-    <div class="proj-card-year">2026</div>
-    <div class="proj-card-cta">View Project</div>
+<nav class="more-work" aria-label="More projects">
+  <div class="more-work-inner">
+    <a href="human-robot-teaming.html"><span class="label">Previous</span><div class="t">Human-Robot Teaming Pipeline</div></a>
+    <a href="aloft.html"><span class="label">Next</span><div class="t">Aloft: Personal Flight Log</div></a>
   </div>
-</a><a href="../projects/fsae.html" class="proj-card">
-  <div class="proj-card-thumb"><img src="../assets/photos/fsae.jpg" alt="Formula SAE ER-08 Race Car" loading="lazy"></div>
-  <div class="proj-card-body">
-    <div class="proj-card-num">P.01</div>
-    <div class="proj-card-title">Formula SAE ER-08 Race Car</div>
-    <div class="proj-card-tags"><span class="tag">ERAU Motorsports</span><span class="tag" style="color:var(--accent2)">Aerodynamics & Vehicle Dynamics Engineer</span></div>
-    <div class="proj-card-year">2023 - 2024</div>
-    <div class="proj-card-cta">View Project</div>
+</nav>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>&copy; 2026 Dinuka Hannadige &middot; <a href="mailto:Dinuka.Hannadige@outlook.com">Dinuka.Hannadige@outlook.com</a></span>
+    <span class="links"><a href="https://www.linkedin.com/in/dinuka-hannadige" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/diha7172" target="_blank" rel="noopener">GitHub</a><a href="../Hannadige_Dinuka_Resume.pdf" target="_blank" rel="noopener">Resume</a></span>
   </div>
-</a><a href="../projects/dbf-v3.html" class="proj-card">
-  <div class="proj-card-thumb"><img src="../assets/photos/dbf-v3.jpg" alt="Colorado Design Build Fly - v3" loading="lazy"></div>
-  <div class="proj-card-body">
-    <div class="proj-card-num">P.03</div>
-    <div class="proj-card-title">Colorado Design Build Fly - v3</div>
-    <div class="proj-card-tags"><span class="tag">CU Boulder</span><span class="tag" style="color:var(--accent2)">Propulsion Engineer</span></div>
-    <div class="proj-card-year">2025 - 2026</div>
-    <div class="proj-card-cta">View Project</div>
-  </div>
-</a>
-  </div>
-</section>
-<section id="contact">
-  <div class="section-header">
-    <span class="section-num">05</span>
-    <h2 class="section-title">Contact</h2>
-    <div class="section-line"></div>
-  </div>
-  <div class="contact-details-only">
-    <h3>Let's connect.</h3>
-    <p>I'm open to engineering opportunities, research collaborations, internships, or just connecting with fellow engineers.</p>
-    <div class="contact-details">
-      <div class="contact-item"><div class="contact-icon">✉</div><div><div class="ci-label">Email</div><div class="ci-value"><a href="mailto:Dinuka.Hannadige@outlook.com">Dinuka.Hannadige@outlook.com</a></div></div></div>
-      <div class="contact-item"><div class="contact-icon">☏</div><div><div class="ci-label">Phone</div><div class="ci-value">(386) 331-3306</div></div></div>
-      <div class="contact-item"><div class="contact-icon">◎</div><div><div class="ci-label">Location</div><div class="ci-value">Boulder, Colorado</div></div></div>
-      <div class="contact-item"><div class="contact-icon" style="font-size:10px;font-weight:700;">in</div><div><div class="ci-label">LinkedIn</div><div class="ci-value"><a href="https://www.linkedin.com/in/dinuka-hannadige" target="_blank" rel="noopener">linkedin.com/in/dinuka-hannadige</a></div></div></div><div class="contact-item"><div class="contact-icon" style="font-size:9px;font-weight:700;">GH</div><div><div class="ci-label">GitHub</div><div class="ci-value"><a href="https://github.com/diha7172" target="_blank" rel="noopener">github.com/diha7172</a></div></div></div>
-    </div>
-  </div>
-</section>
-<footer>
-  <p>© 2026 Dinuka Hannadige · Aerospace Engineer</p>
-  <p><a href="https://github.com/diha7172" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/dinuka-hannadige" target="_blank" rel="noopener">LinkedIn</a> · Boulder, Colorado</p>
 </footer>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden><button class="lightbox-close" aria-label="Close viewer">&times;</button><img alt=""><div class="lightbox-cap" id="lightbox-cap"></div></div>
@@ -174,5 +144,6 @@
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close();});
 })();
 </script>
+<script src="../site.js"></script>
 </body>
 </html>
